@@ -1,0 +1,16 @@
+<body style="background-color: rgb(107, 159, 50);">
+    <h1>login</h1>
+</body>
+<a href="{% url 'signup' %}">signup</a>
+
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <input type="text" placeholder="log name" name="username"> 
+    <input type="text" placeholder="log password" name="password"> 
+
+    <button type="submit">login</button>
+
+</form>
