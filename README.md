@@ -1,4 +1,5 @@
-<img width="1916" height="1028" alt="Screenshot 2026-06-25 212303" src="https://github.com/user-attachments/assets/9ff68726-f485-4e4f-81b3-4fe93c8c9b6e" />
+
+https://github.com/user-attachments/assets/a6c061d3-d858-4e39-b58d-65ec03161266
 ### 💬 ChitChat – Stranger Talk & Social Networking Platform
 
 #### 📌 Project Summary
@@ -69,6 +70,5 @@ Successfully developed a feature-rich social networking platform that promotes s
 
 
 
-https://github.com/user-attachments/assets/a6c061d3-d858-4e39-b58d-65ec03161266
 
 
